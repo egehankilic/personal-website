@@ -35,6 +35,9 @@ export function Hero() {
           transition={{ duration: 0.65, delay: 0.05, ease: [0.22, 1, 0.36, 1] }}
           className="mt-8 max-w-4xl pb-1 font-display text-[clamp(2.6rem,6vw,4.25rem)] font-semibold leading-[1.1] tracking-tight text-white"
         >
+          <span className="mb-4 block font-sans text-sm font-medium uppercase tracking-[0.3em] text-zinc-400">
+            {site.name}
+          </span>
           From rough ideas
           <span className="block bg-gradient-to-r from-white via-violet-100 to-blue-200 bg-clip-text pb-3 text-transparent">
             to things people use every day.
