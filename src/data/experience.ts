@@ -94,6 +94,8 @@ export const experience: ExperienceItem[] = [
     id: "7",
     role: "Co-Founder",
     company: "Upstreak Media",
+    logo: "/logos/upstreak-media.svg",
+    logoClass: "h-8",
     monogram: "UM",
     period: "2019 - 2020",
     summary:
