@@ -24,7 +24,7 @@ export function About() {
         <SectionHeading
           eyebrow="About"
           title={`Hi, I’m ${site.name.split(" ")[0]}.`}
-          subtitle="I'm a software developer who builds enterprise platforms by day and AI products on the side, from ServiceNow workflows and EU-funded ESG research platforms to RAG copilots and ML pipelines."
+          subtitle="I build agentic AI systems: LLM agents, RAG pipelines and autonomous engineering workflows, from a €6.2M EU-funded research project to my own AI startup."
         />
 
         <div className="grid gap-6 lg:grid-cols-[1.1fr_minmax(0,0.9fr)] lg:gap-10">
@@ -37,16 +37,19 @@ export function About() {
               </span>
             </div>
             <p className="text-sm leading-relaxed text-zinc-300 sm:text-[15px]">
-              I&apos;m co-founding Koby, an AI startup that helps small and medium-sized
-              businesses grow. It analyses a business&apos;s website, Google presence and social
-              media, then turns the evidence into a few concrete priorities and a
-              customer-ready report. I build the AI side of the product.
+              I&apos;m co-founding Koby, an AI startup for small and mid-sized businesses. Its
+              AI pipeline gathers evidence from a business&apos;s website, Google presence and
+              social media, ranks what will actually move revenue, and turns it into at most
+              three evidence-backed priorities and a customer-ready report. I own the AI side
+              end to end: LLM orchestration, the analysis pipeline and the cost and quality
+              controls around it. The company itself runs on agents: coding agents open pull
+              requests, CI gates them and a merge bot ships to production every day.
             </p>
             <p className="mt-4 text-sm leading-relaxed text-zinc-300 sm:text-[15px]">
-              Alongside that I&apos;m a Software Developer at snacc-it GmbH, contributing to
-              Project ETHICA, a €6.2M EU-funded R&D initiative building a Digital Product
-              Passport platform that uses LLMs and RAG to automate ESG compliance verification
-              across global supply chains. I also work across ServiceNow: incident
+              Alongside that I&apos;m a Software Developer at snacc-it GmbH, working on
+              Project ETHICA, a €6.2M EU-funded (CELTIC-NEXT / EUREKA) AI research initiative
+              building a Digital Product Passport platform that uses LLMs and retrieval-augmented
+              generation to automate ESG compliance verification across global supply chains. I also work across ServiceNow: incident
               management, travel reimbursement, illness reporting, and enterprise web development.
               On the side I build AI projects like DeepScholar, a RAG research copilot that
               keeps its answers grounded in real, citable sources.
@@ -59,7 +62,7 @@ export function About() {
               I write about RAG architecture, LLM evaluation, and production ML on Medium.
             </p>
             <div className="mt-8 grid gap-4 sm:grid-cols-3">
-              {["Aachen, Germany", "Remote-friendly", "AI & ML focused"].map((chip) => (
+              {["Aachen, Germany", "Agentic AI", "LLMs & RAG"].map((chip) => (
                 <div
                   key={chip}
                   className="rounded-2xl border border-white/10 bg-black/30 px-4 py-3 text-xs font-medium uppercase tracking-[0.18em] text-zinc-400"
