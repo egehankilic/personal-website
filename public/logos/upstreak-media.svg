@@ -1,14 +1,30 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 188 64" width="188" height="64" role="img" aria-label="Upstreak Media">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 212 64" width="212" height="64" role="img" aria-label="UpStreak Media">
   <defs>
-    <linearGradient id="um-g" x1="0" y1="1" x2="1" y2="0">
-      <stop offset="0" stop-color="#B91C1C"/>
-      <stop offset="1" stop-color="#F43F3F"/>
+    <linearGradient id="usm-bg" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#7F0A16"/>
+      <stop offset="0.55" stop-color="#D3172A"/>
+      <stop offset="1" stop-color="#FF5A4E"/>
     </linearGradient>
+    <linearGradient id="usm-tail" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#fff" stop-opacity="0"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0.95"/>
+    </linearGradient>
+    <clipPath id="usm-tri"><path d="M26 15.5 Q26 13 28.2 14.2 L49.2 29.8 Q51.4 31.4 49.2 33 L28.2 48.6 Q26 49.8 26 47.3 Z"/></clipPath>
+    <clipPath id="usm-box"><rect x="2" y="2" width="60" height="60" rx="16"/></clipPath>
   </defs>
-  <rect x="2" y="2" width="60" height="60" rx="14" fill="url(#um-g)"/>
-  <path d="M17 20 V36 a15 15 0 0 0 30 0 V31" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M38 23 L47 14 L56 23" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M47 15 V31" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round"/>
-  <text x="76" y="30" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="24" font-weight="700" fill="#ffffff" letter-spacing="0.2">Upstreak</text>
-  <text x="77" y="54" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="600" fill="#F87171" letter-spacing="4">MEDIA</text>
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="url(#usm-bg)"/>
+  <rect x="2.75" y="2.75" width="58.5" height="58.5" rx="15.25" fill="none" stroke="#fff" stroke-opacity="0.18" stroke-width="1.5"/>
+  <g clip-path="url(#usm-box)">
+    <circle cx="54" cy="10" r="22" fill="#fff" opacity="0.08"/>
+    <rect x="7" y="19" width="17" height="4" rx="2" fill="url(#usm-tail)"/>
+    <rect x="4" y="30" width="20" height="4" rx="2" fill="url(#usm-tail)"/>
+    <rect x="11" y="41" width="13" height="4" rx="2" fill="url(#usm-tail)"/>
+  </g>
+  <g clip-path="url(#usm-tri)" fill="#fff">
+    <rect x="24" y="10" width="30" height="13"/>
+    <rect x="24" y="26.5" width="30" height="11"/>
+    <rect x="24" y="41" width="30" height="13"/>
+  </g>
+  <text x="76" y="33" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="25" font-weight="800" letter-spacing="-0.4"><tspan fill="#FFFFFF">Up</tspan><tspan fill="#FF4D4D">Streak</tspan></text>
+  <text x="77.5" y="53" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="600" fill="#A1A1AA" letter-spacing="5.2">MEDIA</text>
 </svg>
