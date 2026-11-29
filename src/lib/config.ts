@@ -17,7 +17,7 @@ export const site = {
   initials: "EK",
   title: "Software Developer & Koby Co-founder",
   description:
-    "Egehan Kılıç (Egehan Kilic) is a software developer and co-founder of Koby, building LLM agents, RAG systems and AI products. Software developer at snacc-it, based in Germany.",
+    "Egehan Kılıç (Egehan Kilic) is a software developer in Aachen building agentic AI systems: LLM agents, RAG pipelines and autonomous engineering workflows. He works on Project ETHICA, a €6.2M EU-funded AI research project, and co-founded Koby, an AI startup.",
   url: resolveSiteUrl(),
   email: "egehanantalya@gmail.com",
   social: {
