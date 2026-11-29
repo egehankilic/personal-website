@@ -13,11 +13,11 @@ function resolveSiteUrl(): string {
 }
 
 export const site = {
-  name: "Egehan Kilic",
+  name: "Egehan Kılıç",
   initials: "EK",
-  title: "Software Developer",
+  title: "Software Developer & Koby Co-founder",
   description:
-    "Portfolio of an AI-forward engineer shipping production systems, agents, and interfaces with clarity and craft.",
+    "Egehan Kılıç (Egehan Kilic) is a software developer and co-founder of Koby, building LLM agents, RAG systems and AI products. Software developer at snacc-it, based in Germany.",
   url: resolveSiteUrl(),
   email: "egehanantalya@gmail.com",
   social: {

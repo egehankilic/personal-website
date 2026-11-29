@@ -6,13 +6,13 @@ import { site } from "@/lib/config";
 
 const inter = Inter({
   variable: "--font-inter",
-  subsets: ["latin"],
+  subsets: ["latin", "latin-ext"],
   display: "swap",
 });
 
 const space = Space_Grotesk({
   variable: "--font-space",
-  subsets: ["latin"],
+  subsets: ["latin", "latin-ext"],
   display: "swap",
 });
 
@@ -26,7 +26,7 @@ try {
 export const metadata: Metadata = {
   metadataBase: siteUrl,
   title: {
-    default: `${site.name} | ${site.title}`,
+    default: `${site.name} (Egehan Kilic) | ${site.title}`,
     template: `%s | ${site.name}`,
   },
   description: site.description,
@@ -35,6 +35,7 @@ export const metadata: Metadata = {
   other: { "github-profile": site.social.github },
   creator: site.name,
   keywords: [
+    "Egehan Kılıç",
     "Egehan Kilic",
     "egehankilic",
     "Koby",
@@ -84,11 +85,11 @@ const jsonLd = {
       "@id": `${site.url.replace(/\/$/, "")}/#person`,
       name: site.name,
       givenName: "Egehan",
-      familyName: "Kilic",
-      alternateName: ["Egehan Kılıç", "egehankilic"],
+      familyName: "Kılıç",
+      alternateName: ["Egehan Kilic", "egehankilic"],
       url: site.url,
       image: `${site.url.replace(/\/$/, "")}/opengraph-image`,
-      jobTitle: site.title,
+      jobTitle: "Software Developer",
       description:
         "Co-founder of Koby, an AI startup, and software developer at snacc-it.",
       worksFor: [
