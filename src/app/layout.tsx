@@ -91,7 +91,16 @@ const jsonLd = {
       image: `${site.url.replace(/\/$/, "")}/opengraph-image`,
       jobTitle: "Software Developer",
       description:
-        "Co-founder of Koby, an AI startup, and software developer at snacc-it.",
+        "Software developer working on complex, agentic AI systems (LLM agents, RAG, autonomous engineering workflows). Works on Project ETHICA, a €6.2M EU-funded AI research project at snacc-it, and co-founded the AI startup Koby.",
+      knowsAbout: [
+        "Agentic AI",
+        "AI agents",
+        "Large language models",
+        "Retrieval-augmented generation",
+        "AI for regulatory compliance",
+        "ESG compliance",
+        "Digital Product Passport",
+      ],
       worksFor: [
         { "@type": "Organization", name: "Koby", url: "https://www.linkedin.com/company/getkoby/" },
         { "@type": "Organization", name: "snacc-it" },
