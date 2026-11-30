@@ -24,7 +24,7 @@ export function About() {
         <SectionHeading
           eyebrow="About"
           title={`Hi, I’m ${site.name.split(" ")[0]}.`}
-          subtitle="I build agentic AI systems: LLM agents, RAG pipelines and autonomous engineering workflows, from a €6.2M EU-funded research project to my own AI startup."
+          subtitle="I work on complex, agentic AI systems: LLM agents, RAG pipelines and autonomous engineering workflows. That includes AI for EU-regulated, high-stakes domains in Project ETHICA, a €6.2M EU-funded research project, and my own AI startup, Koby."
         />
 
         <div className="grid gap-6 lg:grid-cols-[1.1fr_minmax(0,0.9fr)] lg:gap-10">
