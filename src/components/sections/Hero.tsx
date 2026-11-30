@@ -8,9 +8,9 @@ import { site } from "@/lib/config";
 import { useTypingCycle } from "@/hooks/useTypingCycle";
 
 const HERO_PHRASES: string[] = [
-  "LLMs",
-  "computer vision",
-  "production ML pipelines",
+  "agentic AI systems",
+  "LLM agents & RAG",
+  "AI for EU-regulated domains",
   "reliable agents in production",
 ];
 
