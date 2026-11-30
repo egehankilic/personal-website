@@ -73,6 +73,8 @@ export const experience: ExperienceItem[] = [
     id: "5",
     role: "Marketing Manager",
     company: "AcIAS e. V.",
+    logo: "/logos/acias.svg",
+    logoClass: "h-10",
     monogram: "AcIAS",
     period: "Apr 2024 - Feb 2025",
     summary:
